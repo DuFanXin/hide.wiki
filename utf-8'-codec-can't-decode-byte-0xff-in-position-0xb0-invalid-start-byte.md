@@ -1,0 +1,1 @@
+change the \hide\hide\data\sun_gain_template.dat to the encoding utf-8
